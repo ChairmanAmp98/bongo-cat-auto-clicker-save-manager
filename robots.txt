@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chairmanamp98.github.io/bongo-cat-auto-clicker-save-manager/sitemap.xml
